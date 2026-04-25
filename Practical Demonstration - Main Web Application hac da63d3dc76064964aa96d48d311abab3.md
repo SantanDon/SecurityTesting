@@ -8,7 +8,7 @@ Welcome to Practical Demonstration of Web Application Hacking here we are going 
 
 Before we begin to hunt we should choose a target that is in scope here we are going to choose our target as OWASP (Open Web Application Security Project) Juice Shop Project which is an insecure web application.
 
-When we hunt, it's important to look at every target in its own right. We are going to look at the OWASP juice shop. In this demonstration you will be show all the topic we went over and which parameters we will be using to test. Not all of our tests will lead to existing issues but still we **Have** to do all these tests. We are no longer practicing right now, this is bug bounties. 
+When we hunt, it's important to look at every target in its own right. We are going to look at the OWASP juice shop. In this demonstration you will be shown all the topics we went over and which parameters we will be using to test. Not all of our tests will lead to existing issues but still we **Have** to do all these tests. We are no longer practicing right now, this is bug bounties. 
 
 # OWASP Juice Shop
 
