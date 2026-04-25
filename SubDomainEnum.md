@@ -16,7 +16,7 @@
 
 # Usage And flow
 ## Amass
-First off, i like to use Amass. It will give me a great amount of results and usually makes the other tools seem like nubs.
+First off, i like to use Amass. It will give me a great amount of results and often provides more comprehensive results.
 ### Installation
 #### Requirements
 - Brew Needs to be installed
