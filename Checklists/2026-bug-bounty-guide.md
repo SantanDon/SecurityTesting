@@ -82,7 +82,7 @@ There is no single best platform. Pick the one that fits your current level and 
 
 **Pros**
 - Massive program selection
-- Bugcrowd Academy provides in-depth vulnerability learning resources
+- Bugcrowd Academy provides in-depth vulnerability learning resourcessources
 - Helpful triager feedback
 
 **Cons**
