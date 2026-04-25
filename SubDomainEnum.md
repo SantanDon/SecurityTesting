@@ -32,7 +32,7 @@ First off, i like to use Amass. It will give me a great amount of results and us
     This will result in CIDR records:
      amass intel -ip -src -cidr IP.IP.IP.IP
 ## Other general tools
-We can run other tools like SubFinder, FinDomain, dnssearch,... to complete our list, for those see the github pages.
+We can run other tools like SubFinder, Findomain, dnssearch,... to complete our list, for those see the github pages.
 
 # List of Tools
 ## General Tools
