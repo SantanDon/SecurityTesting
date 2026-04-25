@@ -75,7 +75,7 @@ There is no single best platform. Pick the one that fits your current level and 
 - Community events and educational resources
 
 **Cons**
-- Negative karma for invalid reports; too many puts you in a restricted queue (30-day wait before re-submitting to some programs)
+- Negative karma for invalid reports; accumulating too many puts you in a restricted queue (30-day wait before re-submitting to some programs)
 - Very high competition on popular programs
 
 ### Bugcrowd
