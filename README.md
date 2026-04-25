@@ -1,1 +1,1 @@
-
+     # Limit input processing to the first 2048 characters
