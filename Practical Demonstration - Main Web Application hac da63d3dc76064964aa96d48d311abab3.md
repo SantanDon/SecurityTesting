@@ -58,7 +58,7 @@ Click the "Deploy app" button, the app will now start deploying. It will take a 
 
 ![Practical%20Demonstration%20-%20Main%20Web%20Application%20hac%20da63d3dc76064964aa96d48d311abab3/Untitled%202.png](Practical%20Demonstration%20-%20Main%20Web%20Application%20hac%20da63d3dc76064964aa96d48d311abab3/Untitled%202.png)
 
-We Successfully Deployed our App, and We can now view our app 😉
+We Successfully deployed the application.y Deployed our App, and We can now view our app 😉
 
 ## Identifying Nature of our target
 
