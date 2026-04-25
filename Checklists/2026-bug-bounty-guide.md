@@ -45,7 +45,7 @@ These rules should be tattooed on your brain before you open a single browser ta
 - **VDP is your training ground.** Less competition, lower-hardened apps, earns you private program invites. Don't chase money before you have a process.
 - **Barriers are your friends.** Dutch-only program? Non-English docs? Mobile-only setup process? Other hunters drop off. You push through.
 - **Impact is king.** Two vulnerabilities of the same type can have wildly different severities depending on what you can do with them. Always ask: *what can an attacker actually achieve here?*
-- **GDPR multiplier (EU targets).** Accessing another user's PII on a European program is a GDPR violation by definition. This significantly raises severity — use it when you can.
+- **GDPR multiplier (EU targets).** Accessing another user's PII outside of scope on a European program is a GDPR violation by definition. This significantly raises severity — use it when you can.
 
 ---
 
