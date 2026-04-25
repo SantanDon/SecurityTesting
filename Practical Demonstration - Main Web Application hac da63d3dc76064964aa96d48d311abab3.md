@@ -18,7 +18,7 @@ In general if we want to hunt bugs on a target we  will search for the applicati
 
 Here I am choosing Heroku  for installing our Juice Shop as this is free  and easy to use, you can also choose other ways like installing  Docker Images.
 
-Step 1: go to [https://www.heroku.com/](https://www.heroku.com/) and Sign up for an account if you are not having.
+Step 1: go to [https://www.heroku.com/](https://www.heroku.com/) and Sign up for an account if you do not have one.
 
          If you are having an account then go to step 2
 
