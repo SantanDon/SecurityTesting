@@ -48,7 +48,7 @@ I can show you the exact same impact from replacing the JWT by replacing the obj
 - You might be changing random people's data
 - You might be testing in a production environment
 
-Note: If you use automation, you can only delete an object ones
+Note: If you use automation, you can only delete an object once
 
 ## i found key x while hunting, is it valid? 
 [Check out this keyhacks repo](https://github.com/streaak/keyhacks)
