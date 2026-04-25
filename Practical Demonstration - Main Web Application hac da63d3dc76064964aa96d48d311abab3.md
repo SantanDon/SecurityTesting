@@ -1,4 +1,4 @@
-# Practical Demonstration - Main     Web Application hacking
+# Practical Demonstration - Main Web Application Hacking
 
 # Introduction
 
